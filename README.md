@@ -64,7 +64,7 @@
 
 <h2 align="center">📈 Contribution Graph</h2>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nughnguyen&theme=tokyo-night&hide_border=true&area=true&radius=16" alt="Activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nughnguyen&theme=tokyo-night&hide_border=true&area=true&radius=16" alt="Activity graph" />
 
 <div align="center">
 
